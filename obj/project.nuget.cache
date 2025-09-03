@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "vHrZKjQCFOQ=",
+  "success": true,
+  "projectFilePath": "E:\\HofManager\\HofManager\\HofManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marti\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.118\\stub.system.data.sqlite.core.netstandard.1.0.118.nupkg.sha512",
+    "C:\\Users\\marti\\.nuget\\packages\\system.data.sqlite.core\\1.0.118\\system.data.sqlite.core.1.0.118.nupkg.sha512"
+  ],
+  "logs": []
+}
